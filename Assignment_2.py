@@ -1,3 +1,3 @@
-t1 = (10 , 20 , 30 , 40 , 50, 20 , 60 , 50 , 80 , 90 , 10)
-print(t1.count(20))
-print(t1.index(50))
+groceries = {"milk": 3.50, "bread": 2.00, "eggs": 2.50, "cheese": 5.00, "apples": 1.20}
+print(groceries)
+print(type(groceries))
