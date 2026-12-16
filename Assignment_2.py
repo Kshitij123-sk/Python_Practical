@@ -1,3 +1,3 @@
-groceries = {"milk": 3.50, "bread": 2.00, "eggs": 2.50, "cheese": 5.00, "apples": 1.20}
-print(groceries)
-print(type(groceries))
+student_1={'math':90,'science':80,'english':70}
+print(student_1['math'])
+print(student_1.get('science'))
